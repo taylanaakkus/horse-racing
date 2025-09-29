@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.app.json",
+  "include": [
+    "env.d.ts",
+    "src/**/*",
+    "src/**/*.vue",
+    "tests/**/*",
+    "tests/shims-vue.d.ts"
+  ],
+  "exclude": [],
+  "compilerOptions": {
+    "composite": false,
+    "verbatimModuleSyntax": false,
+    "types": ["jest", "@types/jest", "jsdom"]
+  }
+}

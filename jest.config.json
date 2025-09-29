@@ -1,0 +1,19 @@
+{
+  "testEnvironment": "jsdom",
+  "moduleNameMapper": {
+    "^@/(.*)$": "<rootDir>/src/$1",
+    "\\.(css|less|scss|sass)$": "identity-obj-proxy"
+  },
+  "transform": {
+    "^.+\\.vue$": "@vue/vue3-jest",
+    "^.+\\.(ts|tsx)$": ["ts-jest", {
+      "tsconfig": "tsconfig.test.json"
+    }],
+    "^.+\\.js$": "babel-jest"
+  },
+  "transformIgnorePatterns": ["node_modules/(?!(pinia)/)"],
+  "setupFilesAfterEnv": ["<rootDir>/tests/unit/setup.ts"],
+  "testEnvironmentOptions": {
+    "customExportConditions": ["node", "node-addons"]
+  }
+}
